@@ -1,0 +1,25 @@
+{
+  "name": "Ăn Tử Tế",
+  "short_name": "Ăn Tử Tế",
+  "description": "Hiểu cơ thể, ăn vừa đủ: tính calo, ghi bữa ăn, thức uống, vận động và uống đủ nước.",
+  "lang": "vi",
+  "start_url": "./#an-uong",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#a2d9fd",
+  "theme_color": "#79c3fb",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
